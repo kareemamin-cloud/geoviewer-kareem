@@ -12,7 +12,7 @@ See `README.md` for the full protocol and the required fields.
 Example entry. Copy this shape, remove the comment markers, and use a real id.
 Nothing inside this comment is read as a task.
 
-## task-20261221-01 - Example: smoke test for the map loader
+Example entry - task-20261221-01 - smoke test for the map loader
 
 - **From:** Claude Code
 - **Status:** new
